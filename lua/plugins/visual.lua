@@ -179,7 +179,9 @@ return {
     -- enabled = false,
     event = 'BufReadPost',
     opts = {
-      excluded_filetypes = { 'prompt', 'TelescopePrompt', 'noice', 'notify' },
+      exclude = {
+        filetypes = { 'prompt', 'TelescopePrompt', 'noice', 'notify' },
+      },
     },
   },
   {
