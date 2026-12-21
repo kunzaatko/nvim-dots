@@ -182,6 +182,15 @@ return {
       exclude = {
         filetypes = { 'prompt', 'TelescopePrompt', 'noice', 'notify' },
       },
+      providers = {
+        gitsigns = true,
+      },
+      scrollbar = {
+        layout = {
+          columns = { { 'track', 'thumb', 'marks' } },
+        },
+        visibility = 'active',
+      },
     },
   },
   {
