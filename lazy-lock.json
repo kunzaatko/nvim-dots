@@ -6,7 +6,7 @@
   "blink-cmp-git": { "branch": "master", "commit": "4f1f129262d6e54f1ededce056b59b54c096f81c" },
   "blink-cmp-latex": { "branch": "main", "commit": "4f2910b98dabed17a1667ab806354faa8763098e" },
   "blink-cmp-words": { "branch": "main", "commit": "d6a56f532a1826b4f3aeed4d5e2fe7b8743a9244" },
-  "blink-ripgrep.nvim": { "branch": "main", "commit": "8f796c5c217ea1ee55af5b0eb6bfa37ff6e48a29" },
+  "blink-ripgrep.nvim": { "branch": "main", "commit": "c60325e7cd62c1d9aa411169bab36d6865196535" },
   "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
   "cellular-automaton": { "branch": "main", "commit": "1606e9d5d04ff254023c3f3c62842d065708d6d3" },
   "clr-catppuccin": { "branch": "main", "commit": "0fc09c2756ba025daca0ade5134665cadd78c5c9" },
@@ -54,7 +54,7 @@
   "nvim-origami": { "branch": "main", "commit": "a137d35eaabb7cd7be89228229c1aa5b057f5ed7" },
   "nvim-scrollbar": { "branch": "main", "commit": "83b7e469ecc8275ab702d4bc5b85c40dab80c2e6" },
   "nvim-spider": { "branch": "main", "commit": "38f74f733734566bec3b23a9dcf968a5a5559cd6" },
-  "nvim-treesitter": { "branch": "main", "commit": "76b73e307f1f1f207780457cbdf94107dabbd01a" },
+  "nvim-treesitter": { "branch": "main", "commit": "86aced22ca05014fedb7253581eda0f50a36ee05" },
   "nvim-treesitter-textobjects": { "branch": "main", "commit": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187" },
   "nvim-ts-autotag": { "branch": "main", "commit": "dbecc3dacf47cfb6a68c444fc2243034986a61ee" },
   "obsidian.nvim": { "branch": "main", "commit": "14e0427bef6c55da0d63f9a313fd9941be3a2479" },
@@ -91,6 +91,6 @@
   "vim-matchup": { "branch": "master", "commit": "0106b1afd4a2f7e1098037b5ceb161bab7471088" },
   "vimtex": { "branch": "master", "commit": "daf575db25140aea53506dd4df4bb184d267f509" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" },
-  "yazi.nvim": { "branch": "main", "commit": "add9cc7ac3614e2a020f3966784215018975262e" },
+  "yazi.nvim": { "branch": "main", "commit": "4526e6dfe56ce1bdb29200310e36a2596ee735b4" },
   "yuck": { "branch": "master", "commit": "9b5e0370f70cc30383e1dabd6c215475915fe5c3" }
 }

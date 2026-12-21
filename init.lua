@@ -69,7 +69,7 @@ require('lazy').setup({
 require 'config'
 
 vim.cmd.packadd 'nvim.undotree'
-
+vim.cmd [[colorscheme catppuccin-mocha]]
 if vim.version().minor >= 11 then
   -- FIX: Does not work for the LSP servers that are defined manually in the `lsp/` runtime <11-03-2026>
   -- NOTE: Use `.git` as a marker for every LS
@@ -113,18 +113,4 @@ if vim.version().minor >= 11 then
 
   -- NOTE: Must be loaded after `lazy` for plugins to specify the necessary capabilities and `on_attach` functions
   vim.lsp.enable(enabled_servers)
-end
-
----@type boolean
-local colourscheme_loaded
-if vim.env['THEME_COLOUR'] == "'prefer-light'" then
-  ---@diagnostic disable-next-line: param-type-mismatch
-  colourscheme_loaded = pcall(vim.cmd, [[colorscheme dayfox]])
-else
-  ---@diagnostic disable-next-line: param-type-mismatch
-  colourscheme_loaded = pcall(vim.cmd, [[colorscheme catppuccin-frappe]])
-end
-
-if not colourscheme_loaded then
-  vim.cmd [[colorscheme default]]
 end
